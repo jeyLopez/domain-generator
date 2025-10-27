@@ -5,7 +5,26 @@ import "./style.css";
 import "./assets/img/rigo-baby.jpg";
 import "./assets/img/4geeks.ico";
 
+
+  let pronoun = ['the', 'our'];
+  let adj = ['great', 'big'];
+  let noun = ['jogger', 'racoon'];
+
+   for(let p of pronoun ){
+    for(let a of adj){
+      for(let n of noun){
+        let name = p + a + n 
+        let domain = name + ".com"
+         console.log(domain);
+       
+        
+
+      }
+    }
+
+   }
+
 window.onload = function() {
-  //write your code here
-  console.log("Hello Rigo from the console!");
+ 
+  
 };
